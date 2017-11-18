@@ -8,11 +8,11 @@ The Hyperschedule project will deploy three independent services: the _webserver
 
 ### Webserver
 
-This service provides the static HTML, CSS, and JavaScript files comprising the Hyperschedule webapp. It will be deployed using GitHub Pages.
+This service provides the static HTML, CSS, and JavaScript files comprising the Hyperschedule webapp. It will be deployed using Netlify or similar.
 
 ### Course API
 
-This service provides a RESTful API for retrieving and manipulating data about courses listed on the HMC Portal. Querying the API does not require authentication, so that third-party applications may consume course information. However, updating course data requires authentication. The course API holds a connection to a persistent NoSQL database in order to retain course data.
+This service provides a GraphQL API for retrieving and manipulating data about courses listed on the HMC Portal. Querying the API does not require authentication, so that third-party applications may consume course information. However, updating course data requires authentication. The course API holds a connection to a persistent NoSQL database in order to retain course data.
 
 ### Portal scraper
 

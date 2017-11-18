@@ -14,12 +14,14 @@
 * Orthogonal features
   * Make the course list and course search in the same column
     * Show which courses you've added to your list in the search column
+  * Make the course description box stay at the upper right
   * Add query syntax
   * Show course time on hover
   * Add UI for customizing course data
     * Allow customizing course credits
     * Make educated guesses about course credit conversions
   * Settings panel
+    * Add whole-schedule ranking rules?
   * Calendar export
 * Mobile support
   * UI design
